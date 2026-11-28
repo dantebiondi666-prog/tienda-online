@@ -81,7 +81,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se actualizó el estado del PR #138, la release vigente #145, GitHub Pages y la entrega en Slack y campus.
   - Se identificaron las acciones pendientes de aprobación docente, merge a master, tag, release y backport final.
-  
+
 - [feature/dev-async-fetch-api] [Segundo Parcial] Corregir RC01 y RC02: simular Fetch y esperar la carga del catálogo en los tests existentes; agregar pruebas del servicio API e incluir `js/api/*.js` en la cobertura de c8.
   PR: [#137](https://github.com/dantebiondi666-prog/tienda-online/pull/137) - @dantebiondi666-prog (Desarrollador JS Asíncrono - Fetch & APIs)
   Issue: [#135](https://github.com/dantebiondi666-prog/tienda-online/issues/135)
