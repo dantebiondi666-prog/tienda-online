@@ -77,6 +77,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 - [fix/rc1-readme] RC1 - Actualización del estado de la entrega del Segundo Parcial en README.md.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#147](https://github.com/dantebiondi666-prog/tienda-online/pull/147).
   - Issue: [#146](https://github.com/dantebiondi666-prog/tienda-online/issues/146).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se actualizó el estado del PR #138, la release vigente #145, GitHub Pages y la entrega en Slack y campus.
