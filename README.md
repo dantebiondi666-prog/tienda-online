@@ -215,7 +215,13 @@ Se documentaron siete instancias de revisión asistidas por IA sobre tres PR dis
 - [GitHub Projects - Kanban](https://github.com/users/dantebiondi666-prog/projects/3)
 - [Changelog del proyecto](changelog.md)
 
-**Estado al 27/11/2026:** Fetch, AOS y QA integrados en `develop`; correcciones de Lighthouse incorporadas a la rama del Coordinador, sincronizada y validada con 235 pruebas sin fallos. El PR #138 está en revisión. La release del Segundo Parcial, la actualización de GitHub Pages y la entrega siguen pendientes.
+**Estado al 28/11/2026:** Fetch, AOS y QA integrados en `develop`. Las correcciones de Lighthouse fueron incorporadas mediante el PR #143 y el PR #138 del Coordinador/DevOps fue aprobado y mergeado a `develop`.
+
+La entrega del Segundo Parcial se encuentra en el [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145), desde `release/segundo-parcial` hacia `master`.
+
+El sitio se encuentra publicado en [GitHub Pages](https://dantebiondi666-prog.github.io/tienda-online/), configurado desde la rama `release/segundo-parcial`. La entrega fue notificada en Slack y realizada en el campus virtual por el Coordinador.
+
+Actualmente se están resolviendo las Request Changes de la primera revisión docente. Quedan pendientes la aprobación final (LGTM y Approve), el merge hacia `master`, la publicación del tag y release `v2.0-segundo-parcial` y el backport final hacia `develop`.
 
 ## Cómo ejecutar el proyecto y los tests
 
