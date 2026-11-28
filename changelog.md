@@ -8,7 +8,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 
 ### Added
 
-- [feature/coord-devops-segundo-parcial] [Segundo Parcial] Coordinador / DevOps: gestión, coordinación, revisión técnica y documentación del proyecto.
+- [feature/coord-devops-segundo-parcial] feat(devops): coordinacion y documentacion del segundo parcial
   PR: [#138](https://github.com/dantebiondi666-prog/tienda-online/pull/138) - @juanmartinbritos7-cmd (Coordinador / DevOps).
   Responsable: @juanmartinbritos7-cmd (Coordinador / DevOps).
   Issue: [#133](https://github.com/dantebiondi666-prog/tienda-online/issues/133).
@@ -73,6 +73,14 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - [#140](https://github.com/dantebiondi666-prog/tienda-online/issues/140) - SEO: falta meta description.
 
 ### Fixed
+
+- [fix/rc3-titulo-pr138] RC3 - Corrección del título del PR #138 en changelog.md.
+  - Autor: Juan Martin Britos.
+  - Rol: Coordinador/DevOps.
+  - Issue: [#149](https://github.com/dantebiondi666-prog/tienda-online/issues/149).
+  - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+  - Se reemplazó el título anterior por el título exacto del PR #138: `feat(devops): coordinacion y documentacion del segundo parcial`.
+  - Se conservaron la rama, el autor, el rol y la issue asociados al PR original.
 
 - [fix/rc1-readme] RC1 - Actualización del estado de la entrega del Segundo Parcial en README.md.
   - Autor: Juan Martin Britos.
