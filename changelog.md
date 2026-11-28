@@ -77,6 +77,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 - [fix/rc4-titulo-pr143] RC4 - Corrección del título del PR #143 en changelog.md.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#152](https://github.com/dantebiondi666-prog/tienda-online/pull/152).
   - Issue: [#151](https://github.com/dantebiondi666-prog/tienda-online/issues/151).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se reemplazó el título anterior por el título exacto del PR #143: `fix(lighthouse): optimizar Performance, SEO y Best Practices`.
