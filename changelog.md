@@ -77,6 +77,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 - [fix/rc3-titulo-pr138] RC3 - Corrección del título del PR #138 en changelog.md.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#150](https://github.com/dantebiondi666-prog/tienda-online/pull/150).
   - Issue: [#149](https://github.com/dantebiondi666-prog/tienda-online/issues/149).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se reemplazó el título anterior por el título exacto del PR #138: `feat(devops): coordinacion y documentacion del segundo parcial`.
