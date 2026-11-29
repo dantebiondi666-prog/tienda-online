@@ -6,6 +6,8 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 
 ## [Unreleased]
 
+## [Segundo Parcial]
+
 ### Added
 
 - [feature/coord-devops-segundo-parcial] feat(devops): coordinacion y documentacion del segundo parcial
@@ -73,6 +75,16 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - [#140](https://github.com/dantebiondi666-prog/tienda-online/issues/140) - SEO: falta meta description.
 
 ### Fixed
+
+- [fix/rc9-changelog-title] RC9 - Incorporación del título del Segundo Parcial en changelog.md.
+  - Autor: Juan Martin Britos.
+  - Rol: Coordinador/DevOps.
+  - PR: [#163](https://github.com/dantebiondi666-prog/tienda-online/pull/163).
+  - Issue: [#161](https://github.com/dantebiondi666-prog/tienda-online/issues/161).
+  - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+  - Se incorporó un encabezado específico para el Segundo Parcial.
+  - Se conservaron todas las contribuciones y correcciones existentes.
+  - Se mantuvo la estructura histórica del changelog.
 
 - [fix/rc8-lighthouse] RC8 - Formalización de la auditoría Lighthouse post-correcciones como Test Case 14.
   - Autor: Juan Martin Britos.
