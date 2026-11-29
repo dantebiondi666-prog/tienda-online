@@ -2045,7 +2045,7 @@ Testing: 167 specs, 0 failures.
 Cobertura general de líneas: 95,41%.
 
 Evidencia:
-[Auditoría Lighthouse post-correcciones](../../04-testing/lighthouse-post-correcciones.md).
+[TC14 — Auditoría Lighthouse post-correcciones](../../04-testing/test-case-14-lighthouse-post-correcciones.md).
 
 La integración definitiva hacia develop se realizará
 mediante el PR #138.

@@ -74,6 +74,24 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 
 ### Fixed
 
+- [fix/rc8-lighthouse] RC8 - Formalización de la auditoría Lighthouse post-correcciones como Test Case 14.
+  - Autor: Juan Martin Britos.
+  - Rol: Coordinador/DevOps.
+  - PR: [#160](https://github.com/dantebiondi666-prog/tienda-online/pull/160).
+  - Issue: [#159](https://github.com/dantebiondi666-prog/tienda-online/issues/159).
+  - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+  - Se formalizó la auditoría Lighthouse post-correcciones como Test Case 14.
+  - Se adaptó el documento a la estructura de los Test Cases existentes.
+  - Se incorporó la comparación de resultados entre TC11, TC12, TC13 y TC14.
+  - Se actualizaron el índice general de testing, README.md, changelog.md y los SPEC del Coordinador/DevOps y Tester QA.
+  - Se conservaron los Test Cases originales del Tester QA y sus evidencias.
+  - Resultados del TC14: Performance 97, Accessibility 100, Best Practices 100 y SEO 100.
+  - Las cuatro categorías cumplen el umbral mínimo de 95.
+  - Se conservaron los resultados históricos de las pruebas automatizadas y la cobertura de cada ejecución.
+  - Se documentaron las limitaciones relacionadas con las diferencias entre los entornos de ejecución.
+  - Evidencia: [TC14 — Lighthouse post-correcciones](docs/04-testing/test-case-14-lighthouse-post-correcciones.md).
+  - La validación definitiva de las issues #139 y #140 permanece sujeta al retest del Tester QA.
+
 - [fix/rc6-cantidad-reviews] RC6 - Unificación de la cantidad de revisiones asistidas por IA.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
@@ -162,7 +180,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - Cobertura de ramas: 94,16%.
   - Cobertura de funciones: 97,91%.
 
-  Evidencia: [Lighthouse post-correcciones](docs/04-testing/lighthouse-post-correcciones.md).
+  Evidencia: [TC14 — Lighthouse post-correcciones](docs/04-testing/test-case-14-lighthouse-post-correcciones.md).
 
 ## [Release Actividad Obligatoria N°4] - 2026-11-22
 
