@@ -27,7 +27,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - Revalidación del PR #137: 167 tests, 0 failures y 98,21% de cobertura general de líneas.
   - Verificación de la resolución de RC01 y RC02 del PR #137.
   - LGTM y Approve del PR #137.
-  - Documentación de seis instancias de Code Review asistidas por IA: cinco revisiones sobre dos PR distintos y una revisión preliminar del Tester QA.
+  - Documentación de siete instancias de Code Review asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144), incluyendo revisiones iniciales y revalidaciones.
   - Revalidación del PR #136 mediante Node.js y JSDOM.
   - Aceptación técnica de RC01 del PR #136.
   - Verificación de Lighthouse baseline y post-fetch.
@@ -73,6 +73,18 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - [#140](https://github.com/dantebiondi666-prog/tienda-online/issues/140) - SEO: falta meta description.
 
 ### Fixed
+
+- [fix/rc6-cantidad-reviews] RC6 - Unificación de la cantidad de revisiones asistidas por IA.
+  - Autor: Juan Martin Britos.
+  - Rol: Coordinador/DevOps.
+  - PR: [#156](https://github.com/dantebiondi666-prog/tienda-online/pull/156).
+  - Issue: [#155](https://github.com/dantebiondi666-prog/tienda-online/issues/155).
+  - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+  - Se verificaron las instancias de revisión documentadas en el SPEC del Coordinador/DevOps.
+  - Se unificó la cantidad declarada en siete instancias de Code Review asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144).
+  - Se diferenció la cantidad de instancias de revisión de la cantidad de PR independientes revisados.
+  - Se actualizó README.md para aclarar que la revisión complementaria del PR #138 no cuenta para el mínimo exigido.
+  - La cuarta revisión de un PR ajeno permanece pendiente de resolución mediante el RC2.
 
 - [fix/rc5-talles-modal] RC5 - Corrección de los talles disponibles en el modal de productos.
   - Autor: Juan Martin Britos.

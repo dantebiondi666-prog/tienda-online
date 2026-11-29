@@ -190,7 +190,7 @@ El equipo organiza las tareas mediante GitHub Projects y utiliza ramas independi
 - [ ] Preparación de `release/segundo-parcial`, configuración de GitHub Pages y entrega.
 - [ ] Verificación del sitio publicado.
 
-Se documentaron siete instancias de revisión asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144), con seis Request Changes aceptados. El PR #138 recibió además una revisión asistida por IA de Dante; su tratamiento se registra separadamente en el SPEC. El cómputo de una autorrevisión como cuarto PR de la rúbrica requiere confirmación. Las revalidaciones no se contabilizan como PR independientes. El PR #142 se cerró sin merge y fue reemplazado por el #143 para respetar el flujo de integración acordado.
+Se documentaron siete instancias de revisión asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144), con seis Request Changes aceptados. El PR #138 recibió además una revisión asistida por IA de Dante; su tratamiento se registra separadamente en el SPEC. La revisión complementaria del PR #138 no se contabiliza para el mínimo de cuatro PR ajenos exigido por la rúbrica. La cuarta revisión se encuentra pendiente de resolución mediante el RC2. Las revalidaciones no se contabilizan como PR independientes. El PR #142 se cerró sin merge y fue reemplazado por el #143 para respetar el flujo de integración acordado.
 
 ### Documentación y seguimiento
 
