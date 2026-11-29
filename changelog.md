@@ -77,6 +77,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 - [fix/rc5-talles-modal] RC5 - Corrección de los talles disponibles en el modal de productos.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#154](https://github.com/dantebiondi666-prog/tienda-online/pull/154).
   - Issue: [#153](https://github.com/dantebiondi666-prog/tienda-online/issues/153).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se reemplazó `catalogo.obtenerOpcionesFiltro("talle")` por `producto.talles` en `js/script.js`.
