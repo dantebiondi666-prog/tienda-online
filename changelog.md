@@ -79,6 +79,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 - [fix/rc9-changelog-title] RC9 - Incorporación del título del Segundo Parcial en changelog.md.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#163](https://github.com/dantebiondi666-prog/tienda-online/pull/163).
   - Issue: [#161](https://github.com/dantebiondi666-prog/tienda-online/issues/161).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se incorporó un encabezado específico para el Segundo Parcial.
