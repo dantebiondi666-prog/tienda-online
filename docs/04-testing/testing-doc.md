@@ -2,7 +2,7 @@
 
 **Proyecto:** Tienda Online  
 **Entrega:** Primer Parcial — Programación Web I  
-**Alcance:** Test Cases TC6–TC10 y retest final sobre la release desplegada. El Segundo Parcial (TC11–TC13, auditorías Lighthouse) se documenta en la sección final de este archivo.  
+**Alcance:** Test Cases TC6–TC10 y retest final sobre la release desplegada. El Segundo Parcial (TC11–TC14, auditorías Lighthouse) se documenta en la sección final de este archivo.\
 **Herramienta de retest final:** Playwright MCP  
 **Deployment evaluado:** https://dantebiondi666-prog.github.io/tienda-online/  
 **Fecha del retest final:** 2026-10-19  
@@ -42,6 +42,7 @@ La documentación de TC1 a TC5 se conserva en este archivo como antecedente hist
 - [TC11 — Lighthouse: baseline inicial](./test-case-11-lighthouse-baseline.md)
 - [TC12 — Lighthouse: post-fetch](./test-case-12-lighthouse-post-fetch.md)
 - [TC13 — Lighthouse: post-librería externa](./test-case-13-lighthouse-post-library.md)
+- [TC14 — Lighthouse: post-correcciones](./test-case-14-lighthouse-post-correcciones.md)
 
 # Testing del Primer Parcial — TC6 a TC10
 
@@ -604,12 +605,15 @@ No se detectaron bugs relevantes que requirieran nuevas Issues o correcciones ad
 
 ---
 
-# Segundo Parcial — Testing funcional y auditorías Lighthouse (TC11 a TC13)
+# Segundo Parcial — Testing funcional y auditorías Lighthouse (TC11 a TC14)
 
 **Rol:** Tester QA/JS · **Issue:** [#141](https://github.com/dantebiondi666-prog/tienda-online/issues/141) · **Spec:** `docs/03-specs/segundo-parcial/spec-tester-qa-segundo-parcial.md`
+
+## Auditorías originales del Tester QA (TC11 a TC13)
+
 **Herramienta:** Lighthouse en Microsoft Edge (ventana InPrivate, modo Navigation, dispositivo Mobile), servidor local `python -m http.server 8080`.
 
-Las tres auditorías se ejecutaron sobre la misma URL y con la misma configuración, en tres momentos de la integración:
+Las tres auditorías originales se ejecutaron sobre la misma URL y con la misma configuración, en tres momentos de la integración:
 
 | Test Case | Momento | Performance | Accessibility | Best Practices | SEO |
 |---|---|---:|---:|---:|---:|
@@ -617,7 +621,14 @@ Las tres auditorías se ejecutaron sobre la misma URL y con la misma configuraci
 | [TC12](./test-case-12-lighthouse-post-fetch.md) | Después de integrar Fetch (PR #137) | 96 | 100 | 96 | 91 |
 | [TC13](./test-case-13-lighthouse-post-library.md) | Después de integrar la librería AOS (PR #136) | 97 | 100 | 96 | 91 |
 
-Umbral definido: ≥ 95 en las cuatro categorías. No se detectaron regresiones entre momentos. SEO (91) es la única categoría que no alcanza el umbral, por la falta de meta description. El error de consola de Best Practices corresponde al `favicon.ico` inexistente (404 del servidor local).
+Umbral definido: ≥ 95 en las cuatro categorías.
+
+No se detectaron regresiones entre momentos. En el TC13,
+SEO (91) es la única categoría que no alcanza el umbral,
+por la falta de meta description.
+
+El error de consola de Best Practices corresponde al
+`favicon.ico` inexistente (404 del servidor local).
 
 **Issues derivadas del baseline:**
 
@@ -627,3 +638,74 @@ Umbral definido: ≥ 95 en las cuatro categorías. No se detectaron regresiones 
 **Evidencias:** `docs/04-testing/capturas/tc-11/`, `tc-12/` y `tc-13/`.
 
 **Suites de Jasmine y cobertura:** el detalle de `api.spec.js`, `library.spec.js`, los resultados de `npm test` (235 pruebas, 0 fallos), la cobertura y la distinción entre suites exclusivas de Node y suites que corren en el navegador está en [`js/test/testing-doc.md`](../../js/test/testing-doc.md).
+
+## TC14 — Auditoría Lighthouse post-correcciones
+
+**Responsable:** Juan Martin Britos (@juanmartinbritos7-cmd) — Coordinador / DevOps.
+
+**Fecha:** 27/11/2026.
+
+**Rama:** `fix/lighthouse-performance-seo`.
+
+**Herramienta:** Lighthouse en Google Chrome, servidor local `http-server` mediante Node.js.
+
+Se realizó una auditoría complementaria después de implementar
+las correcciones correspondientes a las issues #139 y #140,
+junto con la corrección adicional del error 404 de `favicon.ico`.
+
+### Comparación de resultados
+
+| Categoría | TC11 | TC12 | TC13 | TC14 | Umbral | Estado TC14 |
+|---|---:|---:|---:|---:|---:|---|
+| Performance | 93 | 96 | 97 | 97 | ≥ 95 | Cumple |
+| Accessibility | 100 | 100 | 100 | 100 | ≥ 95 | Cumple |
+| Best Practices | 96 | 96 | 96 | 100 | ≥ 95 | Cumple |
+| SEO | 91 | 91 | 91 | 100 | ≥ 95 | Cumple |
+
+### Validación automatizada
+
+Durante la ejecución complementaria se obtuvieron:
+
+- `npm.cmd test`: 167 specs, 0 failures.
+- `npm.cmd run cobertura`: 167 specs, 0 failures.
+- Sentencias: 95,41%.
+- Ramas: 94,16%.
+- Funciones: 97,91%.
+- Líneas: 95,41%.
+
+Los porcentajes de cobertura se mantuvieron respecto
+de la ejecución previa a las correcciones.
+
+Estos resultados corresponden a la ejecución documentada
+en el TC14 y no reemplazan los resultados registrados
+por el Tester QA en las auditorías originales.
+
+### Evidencias
+
+- [TC14 — Lighthouse post-correcciones](./test-case-14-lighthouse-post-correcciones.md).
+- Captura: `docs/04-testing/capturas/lighthouse-correcciones/lighthouse-post-correcciones.png`.
+
+### Limitaciones
+
+La auditoría TC14 se realizó en un navegador y servidor
+local diferentes de los utilizados en TC11, TC12 y TC13.
+
+Por lo tanto, las variaciones de rendimiento no pueden
+atribuirse exclusivamente a las correcciones implementadas.
+
+El TC14 complementa las auditorías originales y no
+reemplaza el TC13 realizado por el Tester QA.
+
+### Resultado final
+
+**TC14: satisfactorio en el entorno de ejecución documentado.**
+
+Las cuatro categorías de Lighthouse cumplen el umbral
+mínimo establecido para el Segundo Parcial.
+
+No se detectaron regresiones en las validaciones
+automatizadas ni funcionales realizadas durante el TC14.
+
+La resolución definitiva de las issues #139 y #140
+queda sujeta a la revisión del PR, su integración
+y la validación final del Tester QA.

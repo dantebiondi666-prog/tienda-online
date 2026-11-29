@@ -199,7 +199,7 @@ Se documentaron siete instancias de revisión asistidas por IA sobre tres PR dis
 - [SPEC de Fetch](docs/03-specs/segundo-parcial/spec-dev-async-fetch.md)
 - [SPEC de AOS](docs/03-specs/segundo-parcial/spec-dev-libreria-externa.md)
 - [Documentación de la librería AOS](docs/06-librerias/libreria-doc.md)
-- [Auditoría Lighthouse post-correcciones](docs/04-testing/lighthouse-post-correcciones.md)
+- [TC14 — Auditoría Lighthouse post-correcciones](docs/04-testing/test-case-14-lighthouse-post-correcciones.md)
 - [Testing JavaScript](js/test/testing-doc.md)
 - [Issue del Coordinador #133](https://github.com/dantebiondi666-prog/tienda-online/issues/133)
 - [PR del Coordinador #138](https://github.com/dantebiondi666-prog/tienda-online/pull/138)

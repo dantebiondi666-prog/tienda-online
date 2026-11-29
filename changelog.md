@@ -162,7 +162,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - Cobertura de ramas: 94,16%.
   - Cobertura de funciones: 97,91%.
 
-  Evidencia: [Lighthouse post-correcciones](docs/04-testing/lighthouse-post-correcciones.md).
+  Evidencia: [TC14 — Lighthouse post-correcciones](docs/04-testing/test-case-14-lighthouse-post-correcciones.md).
 
 ## [Release Actividad Obligatoria N°4] - 2026-11-22
 

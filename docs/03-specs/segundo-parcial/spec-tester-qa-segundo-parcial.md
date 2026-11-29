@@ -169,6 +169,35 @@ Resultado: Copilot agregó 4 pruebas (carga pendiente, rechazo de red, HTTP 500 
 
 No se detectaron regresiones entre momentos. SEO (91) es la única categoría por debajo del umbral de 95.
 
+#### Auditoría complementaria — TC14 post-correcciones
+
+El Coordinador / DevOps realizó una auditoría complementaria
+el 27/11/2026, después de implementar las correcciones
+correspondientes a las issues #139 y #140.
+
+| Test Case | Performance | Accessibility | Best Practices | SEO |
+|---|---:|---:|---:|---:|
+| TC14 Post-correcciones | 97 | 100 | 100 | 100 |
+
+Las cuatro categorías cumplen el umbral mínimo de 95
+en la ejecución documentada.
+
+La auditoría se realizó utilizando Google Chrome y
+un servidor local http-server mediante Node.js.
+
+Debido a las diferencias en el entorno de ejecución,
+los resultados no son directamente equivalentes a las
+auditorías originales del Tester QA.
+
+Esta auditoría complementa los TC11, TC12 y TC13,
+sin modificar el plan original ni sus resultados.
+
+**Evidencia:**
+[TC14 — Lighthouse post-correcciones](../../04-testing/test-case-14-lighthouse-post-correcciones.md).
+
+La validación definitiva de las correcciones queda
+sujeta a la integración y al retest del Tester QA.
+
 ### 7.3 Issues reportadas
 
 | Issue | Asignada a | Estado |
