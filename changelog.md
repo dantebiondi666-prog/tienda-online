@@ -77,6 +77,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 - [fix/rc6-cantidad-reviews] RC6 - Unificación de la cantidad de revisiones asistidas por IA.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#156](https://github.com/dantebiondi666-prog/tienda-online/pull/156).
   - Issue: [#155](https://github.com/dantebiondi666-prog/tienda-online/issues/155).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se verificaron las instancias de revisión documentadas en el SPEC del Coordinador/DevOps.
