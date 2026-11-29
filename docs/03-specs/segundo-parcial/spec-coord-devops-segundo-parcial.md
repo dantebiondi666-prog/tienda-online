@@ -2682,12 +2682,49 @@ Aprobación definitiva pendiente de Dante.
 - La configuración de GitHub Pages se realizará cuando
   esté disponible la rama release/segundo-parcial.
 
-Estado: coordinación realizada, ejecución pendiente
-de confirmación.
+Estado: coordinación realizada y actualización del tablero
+Kanban verificada el 29/11/2026.
 
+### RC7 — Actualización de issues y tablero Kanban
+
+A partir de las observaciones docentes registradas en
+el PR #145, se actualizaron las issues pendientes y
+se verificaron sus estados en GitHub Projects.
+
+| Issue | Descripción | Estado verificado |
+|---|---|---|
+| #133 | Coordinador / DevOps | In progress |
+| #148 | RC2 - Cuarta revisión de PR asistida por IA | In progress |
+| #157 | RC7 - Actualización de issues y Kanban | In progress |
+| #139 | Performance Lighthouse | Done |
+| #140 | SEO Lighthouse | Done |
+
+Se verificó el cumplimiento del límite de tres tareas
+simultáneas en la columna In progress (3/3).
+
+Las issues #139 y #140 se encuentran cerradas y
+ubicadas en Done. La captura acredita su estado
+administrativo, no la ejecución de un nuevo retest.
+
+Los estados registrados corresponden al momento
+de obtención de la evidencia.
+
+**Trazabilidad:**
+
+- Issue: [#157](https://github.com/dantebiondi666-prog/tienda-online/issues/157).
+- PR: [#158](https://github.com/dantebiondi666-prog/tienda-online/pull/158).
+- Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+
+**Evidencia del tablero Kanban:**
+
+![RC7 - Tablero Kanban actualizado](../../04-testing/capturas/rc7-issues-kanban/rc7-kanban.png)
+
+**Estado de la RC7:** actualización del tablero verificada,
+pendiente de integración del PR #158 y cierre de la issue #157.
 ## 15. Evidencias finales
 
-- GitHub Projects: pendiente.
+- GitHub Projects: [Tablero Kanban del proyecto](https://github.com/users/dantebiondi666-prog/projects/3/views/1).
+- Evidencia RC7: [Tablero Kanban actualizado](../../04-testing/capturas/rc7-issues-kanban/rc7-kanban.png).
 - PR del Coordinador: pendiente.
 - URL de GitHub Pages: pendiente.
 - PR de entrega: pendiente.

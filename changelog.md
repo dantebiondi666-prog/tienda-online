@@ -92,6 +92,26 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - Evidencia: [TC14 — Lighthouse post-correcciones](docs/04-testing/test-case-14-lighthouse-post-correcciones.md).
   - La validación definitiva de las issues #139 y #140 permanece sujeta al retest del Tester QA.
 
+- [fix/rc7-issues-kanban] RC7 - Actualización de issues pendientes y tablero Kanban.
+  - Autor: Juan Martin Britos.
+  - Rol: Coordinador/DevOps.
+  - PR: [#158](https://github.com/dantebiondi666-prog/tienda-online/pull/158).
+  - Issue: [#157](https://github.com/dantebiondi666-prog/tienda-online/issues/157).
+  - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+  - Se actualizaron los checkboxes de la issue #133 y se documentaron las tareas realizadas y pendientes.
+  - Se cerraron las issues #139 y #140, vinculando las correcciones implementadas mediante el PR #143.
+  - Se verificó que las issues correspondientes a las correcciones integradas se encuentren en Done.
+  - Se verificó la actualización de los estados del tablero Kanban.
+  - Las issues #133, #157 y #148 se encuentran en In progress, respetando el límite de tres tareas simultáneas.
+  - Las issues #139 y #140 se encuentran cerradas y ubicadas en Done.
+  - Evidencias:
+    - [Issue #133 - Tareas](docs/04-testing/capturas/rc7-issues-kanban/rc7-issue-133.png).
+    - [Issue #133 - Comentario](docs/04-testing/capturas/rc7-issues-kanban/rc7-issue-133-comentario.png).
+    - [Issue #139 - Performance](docs/04-testing/capturas/rc7-issues-kanban/rc7-issue-139.png).
+    - [Issue #140 - SEO](docs/04-testing/capturas/rc7-issues-kanban/rc7-issue-140.png).
+    - [Tablero Kanban actualizado](docs/04-testing/capturas/rc7-issues-kanban/rc7-kanban.png).
+  - Tablero: [GitHub Projects](https://github.com/users/dantebiondi666-prog/projects/3/views/1).
+
 - [fix/rc6-cantidad-reviews] RC6 - Unificación de la cantidad de revisiones asistidas por IA.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
