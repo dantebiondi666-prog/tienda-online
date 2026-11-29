@@ -74,6 +74,23 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 
 ### Fixed
 
+- [fix/rc5-talles-modal] RC5 - Corrección de los talles disponibles en el modal de productos.
+  - Autor: Juan Martin Britos.
+  - Rol: Coordinador/DevOps.
+  - Issue: [#153](https://github.com/dantebiondi666-prog/tienda-online/issues/153).
+  - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+  - Se reemplazó `catalogo.obtenerOpcionesFiltro("talle")` por `producto.talles` en `js/script.js`.
+  - Se actualizaron las pruebas automatizadas en `js/test/script.spec.js`, conservando la validación de talles incorrectos.
+  - Se verificaron los talles disponibles de Remera (S/M/L), Pantalón (38/40/42) y Campera (M/L/XL).
+  - Resultado: 236 pruebas automatizadas, 0 fallos.
+  - Cobertura: 98,91% de sentencias, 97,35% de ramas, 100% de funciones y 98,91% de líneas.
+  - Evidencias:
+    - [Pruebas automatizadas](docs/04-testing/capturas/rc5-talles-modal/rc5-tests-236-specs.png).
+    - [Cobertura](docs/04-testing/capturas/rc5-talles-modal/rc5-cobertura.png).
+    - [Remera](docs/04-testing/capturas/rc5-talles-modal/rc5-remera.png).
+    - [Pantalón](docs/04-testing/capturas/rc5-talles-modal/rc5-pantalon.png).
+    - [Campera](docs/04-testing/capturas/rc5-talles-modal/rc5-campera.png).
+
 - [fix/rc4-titulo-pr143] RC4 - Corrección del título del PR #143 en changelog.md.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.

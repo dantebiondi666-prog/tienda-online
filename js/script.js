@@ -408,7 +408,7 @@ function renderizarCarrusel() {
       crearElementoConTexto("option", "Seleccioná un talle")
     );
     modalSize.options[0].value = "";
-    for (const talle of catalogo.obtenerOpcionesFiltro("talle")) {
+    for (const talle of producto.talles) {
       const option = crearElementoConTexto("option", talle);
       option.value = talle;
       modalSize.append(option);
