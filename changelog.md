@@ -77,6 +77,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 - [fix/rc7-issues-kanban] RC7 - Actualización de issues pendientes y tablero Kanban.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#158](https://github.com/dantebiondi666-prog/tienda-online/pull/158).
   - Issue: [#157](https://github.com/dantebiondi666-prog/tienda-online/issues/157).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se actualizaron los checkboxes de la issue #133 y se documentaron las tareas realizadas y pendientes.
