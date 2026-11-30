@@ -24,6 +24,11 @@
 
 ### Fixed
 
+- [fix/rc17-rc57-changelog] docs(changelog): normalizar trazabilidad historica RC17-RC57
+  PR: [#167](https://github.com/dantebiondi666-prog/tienda-online/pull/167) - @juanmartinbritos7-cmd (Coordinador / DevOps)
+  Issue(s): [#166](https://github.com/dantebiondi666-prog/tienda-online/issues/166)
+
+
 - [fix/rc10-rc12-documentacion-final] docs(rc10-rc12): actualizar estados y cierre de RC2
   PR: [#165](https://github.com/dantebiondi666-prog/tienda-online/pull/165) - @juanmartinbritos7-cmd (Coordinador / DevOps)
   Issue(s): [#133](https://github.com/dantebiondi666-prog/tienda-online/issues/133), [#148](https://github.com/dantebiondi666-prog/tienda-online/issues/148)
