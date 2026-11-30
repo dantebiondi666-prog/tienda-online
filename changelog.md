@@ -24,6 +24,10 @@
 
 ### Fixed
 
+- [fix/rc58-rc91-trazabilidad] fix(changelog): completar trazabilidad historica RC58-RC91
+  PR: [#201](https://github.com/dantebiondi666-prog/tienda-online/pull/201) - @juanmartinbritos7-cmd (Coordinador / DevOps)
+  Issue(s): [#168](https://github.com/dantebiondi666-prog/tienda-online/issues/168)
+
 - [fix/rc17-rc57-changelog] docs(changelog): normalizar trazabilidad historica RC17-RC57
   PR: [#167](https://github.com/dantebiondi666-prog/tienda-online/pull/167) - @juanmartinbritos7-cmd (Coordinador / DevOps)
   Issue(s): [#166](https://github.com/dantebiondi666-prog/tienda-online/issues/166)
