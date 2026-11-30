@@ -374,24 +374,27 @@ it("enfoca el botón de cerrar cuando el modal termina de abrirse", function () 
     ]).toEqual(["Seleccioná un talle.", true]);
   });
 
- it("no muestra talles que no corresponden al producto seleccionado", function () {
+  it("no muestra talles que no corresponden al producto seleccionado", function () {
     abrirProducto("Remera");
 
     const selector = document.querySelector("#modalProducto select");
-    const talles = Array.from(selector.options).map(option => option.value);
+    const talles = Array.from(selector.options).map(
+      (option) => option.value
+    );
 
-    expect(talles).toContain("M");
-    expect(talles).not.toContain("XL");
+    expect(talles.sort()).toEqual(["", "L", "M", "S"]);
 
     seleccionarTalle("XL");
 
     expect(document.getElementById("modal-talle-feedback").textContent).toBe(
-        "Seleccioná un talle."
+      "Seleccioná un talle."
     );
-    expect(document.querySelector('#modalProducto [type="submit"]').disabled).toBeTrue();
-});
+    expect(
+      document.querySelector('#modalProducto [type="submit"]').disabled
+    ).toBeTrue();
+  });
 
-it("rechaza un talle no disponible incluso si se agrega manualmente al selector", function () {
+  it("rechaza un talle no disponible incluso si se agrega manualmente al selector", function () {
     abrirProducto("Remera");
 
     const selector = document.querySelector("#modalProducto select");
@@ -403,10 +406,12 @@ it("rechaza un talle no disponible incluso si se agrega manualmente al selector"
     seleccionarTalle("XL");
 
     expect(document.getElementById("modal-talle-feedback").textContent).toBe(
-        "Talle XL no disponible."
+      "Talle XL no disponible."
     );
-    expect(document.querySelector('#modalProducto [type="submit"]').disabled).toBeTrue();
-});
+    expect(
+      document.querySelector('#modalProducto [type="submit"]').disabled
+    ).toBeTrue();
+  });
 
   it("rechaza una cantidad cero con el mensaje correspondiente", function () {
     abrirProducto("Remera");

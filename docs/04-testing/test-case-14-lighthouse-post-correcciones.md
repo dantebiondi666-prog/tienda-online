@@ -161,6 +161,41 @@ y están sujetos a la variabilidad propia de Lighthouse.
 Esta auditoría complementaria no reemplaza ni modifica
 el Test Case 13 de Lighthouse post-library.
 
+### Limitaciones de reproducibilidad
+
+Durante la revisión retrospectiva del PR #160
+se verificó la captura original de Lighthouse.
+
+La evidencia confirma la URL auditada y los
+puntajes de las cuatro categorías.
+
+Sin embargo, no fue posible recuperar los
+siguientes datos de la ejecución original:
+
+| Parámetro | Información disponible |
+|---|---|
+| Commit base | `3d41731` |
+| Commit exacto auditado | No confirmado |
+| Navegador | Google Chrome |
+| Versión del navegador | No confirmada |
+| Versión de Lighthouse | No confirmada |
+| Dispositivo | No confirmado |
+| Modo de ejecución | No confirmado |
+| Servidor | http-server mediante Node.js |
+| Informe HTML o JSON | No localizado dentro de docs |
+
+El commit `b26800d` acredita la integración
+posterior del PR #143, pero no permite identificar
+por sí solo el estado exacto del código auditado.
+
+Estas limitaciones no invalidan los resultados
+históricos registrados, pero restringen la
+reproducibilidad exacta de la auditoría y su
+comparación con las ejecuciones anteriores.
+
+No se realizó una nueva auditoría Lighthouse
+como parte de esta revisión retrospectiva.
+
 ## Issues Relacionadas
 
 - **#139:** Performance - Recursos que bloquean el renderizado.
@@ -169,9 +204,28 @@ el Test Case 13 de Lighthouse post-library.
 Las correcciones fueron implementadas y verificadas
 en la rama `fix/lighthouse-performance-seo`.
 
-La resolución definitiva de ambas issues queda sujeta
-a la revisión del PR, su integración y la validación
-final del Tester QA.
+Al momento de la auditoría original, la resolución
+definitiva de ambas issues quedaba sujeta a la revisión
+del PR, su integración y la validación final del Tester QA.
+
+#### Actualización posterior a la auditoría
+
+- PR #143 integrado mediante el commit `b26800d`.
+- Issues #139 y #140 cerradas administrativamente.
+- Ambas issues ubicadas en Done en GitHub Projects.
+
+La integración del PR #143 fue verificada mediante
+el historial de Git.
+
+El cierre administrativo no sustituye el retest
+definitivo del Tester QA, cuya ejecución posterior
+no fue acreditada durante esta revisión retrospectiva.
+
+**Trazabilidad:**
+
+- [PR #143](https://github.com/dantebiondi666-prog/tienda-online/pull/143).
+- [Issue #139](https://github.com/dantebiondi666-prog/tienda-online/issues/139).
+- [Issue #140](https://github.com/dantebiondi666-prog/tienda-online/issues/140).
 
 ## Resultado Final
 

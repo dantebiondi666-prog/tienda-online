@@ -706,6 +706,21 @@ mínimo establecido para el Segundo Parcial.
 No se detectaron regresiones en las validaciones
 automatizadas ni funcionales realizadas durante el TC14.
 
-La resolución definitiva de las issues #139 y #140
-queda sujeta a la revisión del PR, su integración
-y la validación final del Tester QA.
+Al momento de la auditoría original, la resolución
+definitiva de las issues #139 y #140 quedaba sujeta
+a la revisión del PR, su integración y la validación
+final del Tester QA.
+
+Posteriormente, el PR #143 fue integrado mediante
+el commit `b26800d` y ambas issues fueron cerradas
+administrativamente y trasladadas a Done.
+
+El cierre administrativo no sustituye la validación
+técnica definitiva del Tester QA.
+
+Durante la revisión retrospectiva no se acreditó
+la ejecución de un nuevo retest por parte del Tester QA.
+
+Para consultar las limitaciones de reproducibilidad
+y la trazabilidad de la auditoría, ver
+[TC14 — Lighthouse post-correcciones](./test-case-14-lighthouse-post-correcciones.md).

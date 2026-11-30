@@ -195,8 +195,23 @@ sin modificar el plan original ni sus resultados.
 **Evidencia:**
 [TC14 — Lighthouse post-correcciones](../../04-testing/test-case-14-lighthouse-post-correcciones.md).
 
-La validación definitiva de las correcciones queda
+Al momento de la auditoría complementaria, la
+validación definitiva de las correcciones quedaba
 sujeta a la integración y al retest del Tester QA.
+
+Posteriormente, el PR #143 fue integrado mediante
+el commit `b26800d` y las issues #139 y #140
+fueron cerradas administrativamente.
+
+La integración y el cierre administrativo no
+reemplazan el retest definitivo del Tester QA.
+
+No se acreditó la ejecución de un nuevo retest
+del Tester QA durante la revisión retrospectiva.
+
+Se conservan los resultados originales de los
+TC11, TC12 y TC13, y los resultados complementarios
+del TC14.
 
 ### 7.3 Issues reportadas
 
