@@ -238,7 +238,7 @@ El sitio se encuentra publicado en [GitHub Pages](https://dantebiondi666-prog.gi
 
 Al 29/11/2026, las correcciones RC1 y RC3 a RC9 se encuentran integradas en la rama `release/segundo-parcial`.
 
-Se completaron las ocho revisiones retrospectivas asistidas por IA correspondientes a la RC2. Las correcciones derivadas de estas revisiones se encuentran en la etapa de consolidación documental y validación final.
+Se completaron las ocho revisiones retrospectivas asistidas por IA correspondientes a la RC2 y su validación automatizada final, con 236 pruebas, cero fallos y una cobertura de líneas del 98,91%. Las correcciones se encuentran documentadas en el PR #164, pendiente de revisión e integración.
 
 Quedan pendientes la integración de la RC2, el cierre de la issue #148, la aprobación docente definitiva (LGTM y Approve), el merge hacia `master`, la publicación del tag y release `v2.0-segundo-parcial` y el backport final hacia `develop`.
 

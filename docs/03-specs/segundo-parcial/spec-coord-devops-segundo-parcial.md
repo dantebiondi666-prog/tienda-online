@@ -2896,10 +2896,17 @@ Los resultados y las evidencias se encuentran
 registrados en el Anexo RC2 y en los documentos
 correspondientes del proyecto.
 
+Se completó la validación automatizada final de la RC2,
+con 236 pruebas, cero fallos y una cobertura de líneas
+del 98,91%.
+
+Se creó el PR #164 para integrar las correcciones
+en la rama release/segundo-parcial.
+
 Al momento de redactar esta conclusión provisoria,
-permanece pendiente la validación integral de la RC2,
-la creación y revisión de su Pull Request, su
-integración y el cierre de la issue #148.
+permanece pendiente la finalización de su revisión
+técnica, su aprobación, integración y el cierre
+de la issue #148.
 
 La aprobación docente definitiva, la publicación
 de la release y el backport final se realizarán

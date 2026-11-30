@@ -102,8 +102,8 @@ en la sección siguiente.
   - Cobertura final: 98,91% de sentencias, 97,35% de ramas, 100% de funciones y 98,91% de líneas.
   - No se detectaron regresiones en las pruebas ejecutadas ni disminuciones en la cobertura.
   - Evidencias finales:
-  - [Pruebas automatizadas](docs/04-testing/capturas/rc2-code-review/rc2-tests-final.png).
-  - [Cobertura final](docs/04-testing/capturas/rc2-code-review/rc2-cobertura-final.png).
+    - [Pruebas automatizadas](docs/04-testing/capturas/rc2-code-review/rc2-tests-final.png).
+    - [Cobertura final](docs/04-testing/capturas/rc2-code-review/rc2-cobertura-final.png).
   - Estado: validación automatizada completada, pendiente de revisión e integración del PR.
 
 - [fix/rc9-changelog-title] RC9 - Incorporación del título del Segundo Parcial en changelog.md.
