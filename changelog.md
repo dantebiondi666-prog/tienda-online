@@ -104,7 +104,13 @@ en la sección siguiente.
   - Evidencias finales:
     - [Pruebas automatizadas](docs/04-testing/capturas/rc2-code-review/rc2-tests-final.png).
     - [Cobertura final](docs/04-testing/capturas/rc2-code-review/rc2-cobertura-final.png).
-  - Estado: validación automatizada completada, pendiente de revisión e integración del PR.
+    - Revisión asistida por IA del PR #164 completada.
+  - Tres hallazgos adicionales corregidos y revalidados.
+  - Decisión técnica sugerida por la IA: LGTM - Approve.
+  - PR #164 integrado en release/segundo-parcial mediante el commit `03e5a80`.
+  - Issue #148 cerrada y trasladada a Done.
+  - Estado: RC2 integrada y cerrada.
+  - Pendiente: aprobación docente definitiva y operaciones de cierre del Segundo Parcial.
 
 - [fix/rc9-changelog-title] RC9 - Incorporación del título del Segundo Parcial en changelog.md.
   - Autor: Juan Martin Britos.

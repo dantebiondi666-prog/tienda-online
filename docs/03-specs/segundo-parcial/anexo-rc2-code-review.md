@@ -2085,24 +2085,37 @@ con 236 pruebas y cero fallos.
 
 ### 4.7 Estado de la RC2
 
-Las ocho revisiones retrospectivas de los PR
-previamente integrados se encuentran documentadas.
+Las ocho revisiones retrospectivas asistidas por IA
+fueron completadas y documentadas.
 
-Los hallazgos identificados fueron tratados
-y las actualizaciones diferidas fueron incorporadas.
+Los once hallazgos originales fueron tratados:
+diez fueron corregidos y una limitación de
+reproducibilidad fue documentada.
 
-Quedan pendientes:
+La validación automatizada final obtuvo 236 pruebas,
+cero fallos y una cobertura de líneas del 98,91%.
 
-- Validación integral de la documentación.
-- Verificación de las referencias y evidencias.
-- Revisión asistida por IA del propio PR.
+Se completaron las siguientes actividades:
+
+- Validación de la documentación.
+- Verificación de las referencias locales.
+- Creación del PR #164.
+- Revisión asistida por IA del PR #164.
+- Corrección y revalidación de tres hallazgos adicionales.
 - Integración en release/segundo-parcial.
 - Cierre de la issue #148.
-- Actualización del tablero Kanban.
+- Actualización del tablero Kanban a Done.
 
-La aceptación técnica definitiva corresponde
-al responsable humano y la aprobación académica
-corresponde al docente.
+PR de resolución: #164.
+
+Commit de integración: `03e5a80`.
+
+**Estado de la RC2: integrada y cerrada.**
+
+Quedan pendientes la aprobación docente definitiva
+del Segundo Parcial, el merge hacia master,
+la publicación del tag y release y el backport
+final hacia develop.
 
 ## 5. Revisión asistida por IA del PR #164
 
@@ -2178,21 +2191,21 @@ de las imágenes incorporadas.
 
 ### 5.7 Estado final
 
-Los tres hallazgos identificados fueron aceptados,
-corregidos y revalidados mediante los diffs
-proporcionados a ChatGPT.
+Los tres hallazgos identificados en el PR #164
+fueron corregidos y revalidados.
 
 - R164-01: corregido y validado.
 - R164-02: corregido y validado.
 - R164-03: corregido y validado.
 
-git diff --check no informó errores.
-
 Decisión final sugerida por la IA: LGTM - Approve.
 
-No se requieren correcciones técnicas adicionales
-según el alcance de la revisión realizada.
+El PR #164 fue integrado en release/segundo-parcial
+mediante el commit `03e5a80`.
 
-Quedan pendientes la aprobación humana, la
-integración del PR #164, el cierre de la issue #148
-y la actualización del tablero Kanban.
+La issue #148 fue cerrada y trasladada a Done.
+
+La RC2 se encuentra integrada y cerrada.
+
+La aprobación académica definitiva del Segundo
+Parcial permanece pendiente.

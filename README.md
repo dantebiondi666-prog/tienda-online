@@ -28,7 +28,7 @@ Ofrecer una experiencia simple para consultar prendas, comparar sus característ
 - Lighthouse (auditorías de rendimiento, accesibilidad, buenas prácticas y SEO).
 - ChatGPT (asistencia de IA para revisiones de código y coordinación técnica).
 
-Fetch, AOS y el testing avanzado de QA ya se integraron en `develop` mediante los PR #137, #136 y #144. La rama del Coordinador/DevOps incorpora además las correcciones de Lighthouse del PR #143 y se encuentra validada localmente. Su integración definitiva mediante el PR #138 y la publicación del Segundo Parcial siguen pendientes.
+Fetch, AOS y el testing avanzado de QA fueron integrados en `develop` mediante los PR #137, #136 y #144. Se incorporaron las correcciones de Lighthouse del PR #143. El PR [#138](https://github.com/dantebiondi666-prog/tienda-online/pull/138), correspondiente al Coordinador/DevOps, fue aprobado e integrado en `develop`. El Segundo Parcial se encuentra publicado mediante GitHub Pages.
 
 ## Funcionalidades previstas
 
@@ -189,7 +189,7 @@ El equipo organiza las tareas mediante GitHub Projects y utiliza ramas independi
 - [x] Integración del PR del Coordinador (#138) hacia `develop`.
 - [x] Preparación de `release/segundo-parcial`, configuración de GitHub Pages y entrega.
 - [x] Verificación final del sitio publicado.
-- [ ] Integración de la RC2 y cierre de la issue #148.
+- [x] Integración de la RC2 y cierre de la issue #148.
 - [ ] Aprobación docente definitiva del Segundo Parcial.
 - [ ] Integración hacia `master`, publicación de la release y backport final hacia `develop`.
 
@@ -236,11 +236,15 @@ La entrega del Segundo Parcial se encuentra en el [PR #145](https://github.com/d
 
 El sitio se encuentra publicado en [GitHub Pages](https://dantebiondi666-prog.github.io/tienda-online/), configurado desde la rama `release/segundo-parcial`. La entrega fue notificada en Slack y realizada en el campus virtual por el Coordinador.
 
-Al 29/11/2026, las correcciones RC1 y RC3 a RC9 se encuentran integradas en la rama `release/segundo-parcial`.
+Las nueve Request Changes (RC1 a RC9) de la primera revisión docente fueron integradas en la rama `release/segundo-parcial`.
 
-Se completaron las ocho revisiones retrospectivas asistidas por IA correspondientes a la RC2 y su validación automatizada final, con 236 pruebas, cero fallos y una cobertura de líneas del 98,91%. Las correcciones se encuentran documentadas en el PR #164, pendiente de revisión e integración.
+La RC2 fue resuelta mediante ocho revisiones retrospectivas asistidas por IA y la revisión del propio PR #164.
 
-Quedan pendientes la integración de la RC2, el cierre de la issue #148, la aprobación docente definitiva (LGTM y Approve), el merge hacia `master`, la publicación del tag y release `v2.0-segundo-parcial` y el backport final hacia `develop`.
+El PR #164 fue integrado mediante el commit `03e5a80` y la issue #148 fue cerrada y trasladada a Done en el tablero Kanban.
+
+La validación automatizada final obtuvo 236 pruebas, cero fallos y una cobertura de líneas del 98,91%.
+
+Quedan pendientes la aprobación docente definitiva (LGTM y Approve), el merge hacia `master`, la publicación del tag y release `v2.0-segundo-parcial` y el backport final hacia `develop`.
 
 ## Cómo ejecutar el proyecto y los tests
 
