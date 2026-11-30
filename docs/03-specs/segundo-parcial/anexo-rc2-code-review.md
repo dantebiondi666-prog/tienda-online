@@ -10,6 +10,7 @@
 - **Herramienta de IA:** ChatGPT.
 - **Rama:** `fix/rc2-code-review`.
 - **Issue:** [#148](https://github.com/dantebiondi666-prog/tienda-online/issues/148).
+- **PR de resolución:** [#164](https://github.com/dantebiondi666-prog/tienda-online/pull/164).
 - **Revisión docente:** [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
 
 ## 1. Autorización docente
@@ -2094,7 +2095,6 @@ Quedan pendientes:
 
 - Validación integral de la documentación.
 - Verificación de las referencias y evidencias.
-- Creación del Pull Request de la RC2.
 - Revisión asistida por IA del propio PR.
 - Integración en release/segundo-parcial.
 - Cierre de la issue #148.

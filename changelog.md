@@ -83,6 +83,7 @@ en la sección siguiente.
 - [fix/rc2-code-review] RC2 - Revisiones retrospectivas asistidas por IA de los PR de corrección.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
+  - PR: [#164](https://github.com/dantebiondi666-prog/tienda-online/pull/164).
   - Issue: [#148](https://github.com/dantebiondi666-prog/tienda-online/issues/148).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
   - Se documentó la autorización excepcional del docente del 29/11/2026.

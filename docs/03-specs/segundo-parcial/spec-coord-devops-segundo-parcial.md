@@ -2729,7 +2729,7 @@ se encuentra registrada en el [PR #145](https://github.com/dantebiondi666-prog/t
 | RC | Descripción | Responsable | Issue | PR | Estado |
 |---|---|---|---|---|---|
 | RC1 | Actualización del README | Coordinador/DevOps | #146 | #147 | Integrada |
-| RC2 | Cuarta revisión asistida por IA | Coordinador/DevOps | #148 | Pendiente | En validación final |
+| RC2 | Cuarta revisión asistida por IA | Coordinador/DevOps | #148 | #164 | Pendiente de revisión e integración |
 | RC3 | Corrección del título del PR #138 | Coordinador/DevOps | #149 | #150 | Integrada |
 | RC4 | Corrección del título del PR #143 | Coordinador/DevOps | #151 | #152 | Integrada |
 | RC5 | Corrección de talles del modal | Coordinador/DevOps | #153 | #154 | Integrada |
@@ -2849,7 +2849,7 @@ no implica la ejecución de un nuevo retest técnico.
 - Autorización excepcional del docente: [Evidencia RC2](../../04-testing/capturas/rc2-code-review/rc2-autorizacion-docente.png).
 - Revisiones retrospectivas asistidas por IA: [Anexo RC2](./anexo-rc2-code-review.md).
 - Issue de seguimiento de RC2: [#148](https://github.com/dantebiondi666-prog/tienda-online/issues/148).
-- PR de la RC2: pendiente de creación, revisión e integración.
+- PR de la RC2: [PR #164](https://github.com/dantebiondi666-prog/tienda-online/pull/164), pendiente de revisión e integración.
 - Validación automatizada final de RC2: 236 pruebas, 0 fallos.
 - Cobertura final: 98,91% de sentencias, 97,35% de ramas, 100% de funciones y 98,91% de líneas.
 - Evidencia de pruebas finales: [Jasmine](../../04-testing/capturas/rc2-code-review/rc2-tests-final.png).
