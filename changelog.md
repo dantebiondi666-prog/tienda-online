@@ -6,6 +6,10 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 
 ## [Unreleased]
 
+Las contribuciones y correcciones del Segundo Parcial
+pendientes de publicación definitiva se documentan
+en la sección siguiente.
+
 ## [Segundo Parcial]
 
 ### Added
@@ -76,6 +80,31 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
 
 ### Fixed
 
+- [fix/rc2-code-review] RC2 - Revisiones retrospectivas asistidas por IA de los PR de corrección.
+  - Autor: Juan Martin Britos.
+  - Rol: Coordinador/DevOps.
+  - Issue: [#148](https://github.com/dantebiondi666-prog/tienda-online/issues/148).
+  - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+  - Se documentó la autorización excepcional del docente del 29/11/2026.
+  - Se realizaron ocho revisiones retrospectivas asistidas por IA sobre los PR #147, #150, #152, #154, #156, #158, #160 y #163.
+  - Se documentaron los prompts, hallazgos, archivos, líneas, severidades, sugerencias y decisiones finales.
+  - Se identificaron once hallazgos y observaciones: uno de severidad media, ocho de severidad baja y dos informativos.
+  - Se corrigieron diez hallazgos y se documentó explícitamente una limitación de reproducibilidad de Lighthouse.
+  - Se fortalecieron las pruebas automatizadas correspondientes a los talles disponibles en el modal de productos.
+  - Se actualizaron README.md, changelog.md, los SPEC del Coordinador/DevOps y Tester QA, el índice general de testing y el TC14.
+  - Se conservaron las siete instancias originales de revisión asistida por IA sobre tres PR distintos de compañeros.
+  - Se diferenciaron las revisiones originales, complementarias y retrospectivas.
+  - Se incorporó un resumen consolidado de los hallazgos y sus resoluciones.
+  - Documentación: [Anexo RC2](docs/03-specs/segundo-parcial/anexo-rc2-code-review.md).
+  - Evidencia: [Autorización docente](docs/04-testing/capturas/rc2-code-review/rc2-autorizacion-docente.png).
+  - Validación automatizada final: 236 pruebas, 0 fallos.
+  - Cobertura final: 98,91% de sentencias, 97,35% de ramas, 100% de funciones y 98,91% de líneas.
+  - No se detectaron regresiones en las pruebas ejecutadas ni disminuciones en la cobertura.
+  - Evidencias finales:
+  - [Pruebas automatizadas](docs/04-testing/capturas/rc2-code-review/rc2-tests-final.png).
+  - [Cobertura final](docs/04-testing/capturas/rc2-code-review/rc2-cobertura-final.png).
+  - Estado: validación automatizada completada, pendiente de revisión e integración del PR.
+
 - [fix/rc9-changelog-title] RC9 - Incorporación del título del Segundo Parcial en changelog.md.
   - Autor: Juan Martin Britos.
   - Rol: Coordinador/DevOps.
@@ -114,8 +143,9 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - Se cerraron las issues #139 y #140, vinculando las correcciones implementadas mediante el PR #143.
   - Se verificó que las issues correspondientes a las correcciones integradas se encuentren en Done.
   - Se verificó la actualización de los estados del tablero Kanban.
-  - Las issues #133, #157 y #148 se encuentran en In progress, respetando el límite de tres tareas simultáneas.
-  - Las issues #139 y #140 se encuentran cerradas y ubicadas en Done.
+  - Al momento de obtener la evidencia del 29/11/2026, las issues #133, #157 y #148 se encontraban en In progress, respetando el límite de tres tareas simultáneas.
+  - En esa misma verificación, las issues #139 y #140 se encontraban cerradas y ubicadas en Done.
+  - Posteriormente, el PR #158 fue integrado y la issue #157 fue cerrada y trasladada a Done.
   - Evidencias:
     - [Issue #133 - Tareas](docs/04-testing/capturas/rc7-issues-kanban/rc7-issue-133.png).
     - [Issue #133 - Comentario](docs/04-testing/capturas/rc7-issues-kanban/rc7-issue-133-comentario.png).
@@ -134,7 +164,9 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - Se unificó la cantidad declarada en siete instancias de Code Review asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144).
   - Se diferenció la cantidad de instancias de revisión de la cantidad de PR independientes revisados.
   - Se actualizó README.md para aclarar que la revisión complementaria del PR #138 no cuenta para el mínimo exigido.
-  - La cuarta revisión de un PR ajeno permanece pendiente de resolución mediante el RC2.
+  - Al momento de integrar la RC6, la cuarta revisión de un PR ajeno permanecía pendiente de resolución mediante la RC2.
+  - Posteriormente, el 29/11/2026, el docente autorizó una modalidad excepcional basada en revisiones retrospectivas asistidas por IA de los PR de corrección.
+  - Las ocho revisiones retrospectivas se documentaron de forma independiente en el [Anexo RC2](docs/03-specs/segundo-parcial/anexo-rc2-code-review.md).
 
 - [fix/rc5-talles-modal] RC5 - Corrección de los talles disponibles en el modal de productos.
   - Autor: Juan Martin Britos.
@@ -178,7 +210,7 @@ Este archivo se actualiza con cada Pull Request para registrar avances y correcc
   - PR: [#147](https://github.com/dantebiondi666-prog/tienda-online/pull/147).
   - Issue: [#146](https://github.com/dantebiondi666-prog/tienda-online/issues/146).
   - Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
-  - Se actualizó el estado del PR #138, la release vigente #145, GitHub Pages y la entrega en Slack y campus.
+  - Se actualizó el estado del PR #138, el PR de entrega #145, GitHub Pages y la entrega en Slack y campus.
   - Se identificaron las acciones pendientes de aprobación docente, merge a master, tag, release y backport final.
 
 - [feature/dev-async-fetch-api] [Segundo Parcial] Corregir RC01 y RC02: simular Fetch y esperar la carga del catálogo en los tests existentes; agregar pruebas del servicio API e incluir `js/api/*.js` en la cobertura de c8.

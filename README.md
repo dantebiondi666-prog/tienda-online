@@ -185,12 +185,27 @@ El equipo organiza las tareas mediante GitHub Projects y utiliza ramas independi
 - [x] Revisión formal, revalidación e integración de QA (#144).
 - [x] Sincronización de la rama del Coordinador con `develop` y validación automatizada posterior.
 - [x] Auditoría Lighthouse de la integración local combinada.
-- [ ] Completar el requisito de cuatro PR distintos revisados según la rúbrica.
-- [ ] Integración del PR del Coordinador (#138) hacia `develop`.
-- [ ] Preparación de `release/segundo-parcial`, configuración de GitHub Pages y entrega.
-- [ ] Verificación del sitio publicado.
+- [x] Completar las ocho revisiones retrospectivas asistidas por IA según la modalidad excepcional autorizada por el docente para la RC2.
+- [x] Integración del PR del Coordinador (#138) hacia `develop`.
+- [x] Preparación de `release/segundo-parcial`, configuración de GitHub Pages y entrega.
+- [x] Verificación final del sitio publicado.
+- [ ] Integración de la RC2 y cierre de la issue #148.
+- [ ] Aprobación docente definitiva del Segundo Parcial.
+- [ ] Integración hacia `master`, publicación de la release y backport final hacia `develop`.
 
-Se documentaron siete instancias de revisión asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144), con seis Request Changes aceptados. El PR #138 recibió además una revisión asistida por IA de Dante; su tratamiento se registra separadamente en el SPEC. La revisión complementaria del PR #138 no se contabiliza para el mínimo de cuatro PR ajenos exigido por la rúbrica. La cuarta revisión se encuentra pendiente de resolución mediante el RC2. Las revalidaciones no se contabilizan como PR independientes. El PR #142 se cerró sin merge y fue reemplazado por el #143 para respetar el flujo de integración acordado.
+Se documentaron siete instancias de revisión asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144), con seis Request Changes aceptados. Las revalidaciones no se contabilizan como PR independientes.
+
+El PR #138 recibió además una revisión asistida por IA de Dante y un tratamiento complementario documentado en el SPEC del Coordinador/DevOps. Este registro no se contabiliza para el requisito original de cuatro PR ajenos distintos.
+
+El 29/11/2026, el docente autorizó excepcionalmente resolver la RC2 mediante revisiones asistidas por IA de los PR de corrección dirigidos a `release/segundo-parcial`, incluyendo aquellos que ya fueron integrados.
+
+Se completaron ocho revisiones retrospectivas correspondientes a los PR #147, #150, #152, #154, #156, #158, #160 y #163.
+
+Estas revisiones se documentaron de manera independiente de las siete instancias originales, incluyendo los prompts utilizados, hallazgos, severidades, decisiones, correcciones y verificaciones realizadas.
+
+La documentación completa se encuentra disponible en el [Anexo RC2 — Revisiones retrospectivas asistidas por IA](docs/03-specs/segundo-parcial/anexo-rc2-code-review.md).
+
+El PR #142 se cerró sin merge y fue reemplazado por el #143 para respetar el flujo de integración acordado.
 
 ### Documentación y seguimiento
 
@@ -221,7 +236,11 @@ La entrega del Segundo Parcial se encuentra en el [PR #145](https://github.com/d
 
 El sitio se encuentra publicado en [GitHub Pages](https://dantebiondi666-prog.github.io/tienda-online/), configurado desde la rama `release/segundo-parcial`. La entrega fue notificada en Slack y realizada en el campus virtual por el Coordinador.
 
-Actualmente se están resolviendo las Request Changes de la primera revisión docente. Quedan pendientes la aprobación final (LGTM y Approve), el merge hacia `master`, la publicación del tag y release `v2.0-segundo-parcial` y el backport final hacia `develop`.
+Al 29/11/2026, las correcciones RC1 y RC3 a RC9 se encuentran integradas en la rama `release/segundo-parcial`.
+
+Se completaron las ocho revisiones retrospectivas asistidas por IA correspondientes a la RC2. Las correcciones derivadas de estas revisiones se encuentran en la etapa de consolidación documental y validación final.
+
+Quedan pendientes la integración de la RC2, el cierre de la issue #148, la aprobación docente definitiva (LGTM y Approve), el merge hacia `master`, la publicación del tag y release `v2.0-segundo-parcial` y el backport final hacia `develop`.
 
 ## Cómo ejecutar el proyecto y los tests
 
