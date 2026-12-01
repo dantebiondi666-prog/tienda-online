@@ -2045,7 +2045,7 @@ Testing: 167 specs, 0 failures.
 Cobertura general de líneas: 95,41%.
 
 Evidencia:
-[Auditoría Lighthouse post-correcciones](../../04-testing/lighthouse-post-correcciones.md).
+[TC14 — Auditoría Lighthouse post-correcciones](../../04-testing/test-case-14-lighthouse-post-correcciones.md).
 
 La integración definitiva hacia develop se realizará
 mediante el PR #138.
@@ -2468,10 +2468,23 @@ simulada de QA y las correcciones del Coordinador.
 - Rama del Coordinador sincronizada con develop.
 
 Se registran siete instancias de Code Review
-asistidas por IA, correspondientes a tres PR distintos.
+asistidas por IA, correspondientes a tres PR distintos
+de compañeros (#137, #136 y #144).
 
-Queda pendiente completar el requisito de cuatro
-PR distintos revisados.
+Las revisiones iniciales y las revalidaciones se
+contabilizan como instancias de revisión, pero no
+como Pull Requests independientes.
+
+Al momento de este registro, quedaba pendiente
+completar el requisito de cuatro PR ajenos distintos.
+
+Posteriormente, el 29/11/2026, el docente autorizó
+una modalidad excepcional para resolver la RC2
+mediante revisiones asistidas por IA de los PR de
+corrección contra release/segundo-parcial.
+
+Estas revisiones retrospectivas se documentan
+por separado en el [Anexo RC2](./anexo-rc2-code-review.md).
 
 #### Validación posterior a la integración de QA
 
@@ -2627,7 +2640,7 @@ trazabilidad y autenticidad de las revisiones.
 
 | ID | Observación | Estado |
 |---|---|---|
-| RC01 | Completar cuatro PR distintos revisados | Cuarto PR analizado; aceptación según rúbrica pendiente |
+| RC01 | Completar cuatro PR distintos revisados | PR #138 revisado de forma complementaria, excluido del requisito original. Resolución mediante la modalidad excepcional autorizada para la RC2 docente. |
 | RC02 | Completar trazabilidad de prompts e inline | Anexo incorporado; evidencia restante pendiente |
 | RC03 | Actualizar README después de QA | Corregido y revalidado |
 | RC04 | Reubicar el fix de Lighthouse | Corregido y revalidado |
@@ -2641,20 +2654,67 @@ y del changelog mediante git diff.
 Las correcciones son documentales y no modifican
 la lógica JavaScript previamente validada.
 
-Se registran ocho instancias de revisión asistida
-por IA correspondientes a cuatro PR distintos:
+Se conservan ocho registros numerados de Code Review
+asistidos por IA, diferenciados de la siguiente manera:
+
+**Revisiones originales de PR ajenos:**
 
 - PR #137: Fetch y APIs.
 - PR #136: Librería AOS.
 - PR #144: Tester QA.
+
+Estos tres PR reúnen siete instancias de revisión
+asistida por IA, incluyendo revisiones iniciales
+y revalidaciones.
+
+**Registro complementario:**
+
 - PR #138: Coordinador/DevOps.
 
-Las primeras tres PR corresponden a contribuciones
-de compañeros. La cuarta corresponde a una revisión
-externa de Dante y una autorrevisión complementaria.
+El registro N.º 8 corresponde al tratamiento de
+la revisión externa realizada por Dante y a una
+autorrevisión complementaria del PR del Coordinador.
 
-Queda sujeta a confirmación docente la aceptación
-de esta modalidad para el mínimo de la rúbrica.
+Este registro no se contabiliza para el requisito
+original de cuatro PR ajenos distintos.
+
+**Resolución excepcional de la RC2:**
+
+El 29/11/2026, el docente autorizó realizar revisiones
+asistidas por IA sobre los PR de corrección dirigidos
+a release/segundo-parcial, incluyendo aquellos que
+ya fueron integrados.
+
+Esta modalidad reemplaza excepcionalmente la cuarta
+revisión solicitada en la RC2.
+
+Las revisiones retrospectivas se registran de manera
+independiente, conservando los resultados históricos
+de las siete instancias originales.
+
+Documentación: [Anexo RC2 - Revisiones retrospectivas asistidas por IA](./anexo-rc2-code-review.md).
+
+Evidencia: [Autorización docente](../../04-testing/capturas/rc2-code-review/rc2-autorizacion-docente.png).
+
+**Estado de las revisiones retrospectivas:**
+
+- Ocho PR de corrección revisados con asistencia de IA.
+- Ocho revisiones retrospectivas documentadas.
+- Once hallazgos y observaciones identificados y tratados.
+- Cero hallazgos de severidad alta.
+- Diez hallazgos corregidos y una limitación documentada.
+- Actualizaciones documentales diferidas incorporadas.
+
+Las revisiones retrospectivas se realizaron conforme
+a la autorización excepcional del docente del 29/11/2026.
+
+Los prompts, hallazgos, archivos, líneas, severidades,
+sugerencias, decisiones y verificaciones se encuentran
+registrados en el [Anexo RC2](./anexo-rc2-code-review.md).
+
+Quedan pendientes la validación integral, la revisión
+asistida por IA del propio PR de la RC2, su integración
+y el cierre de la issue #148.
 
 PR:
 https://github.com/dantebiondi666-prog/tienda-online/pull/138
@@ -2663,9 +2723,40 @@ Aprobación definitiva pendiente de Dante.
 
 ## 13. Registro de Request Changes del docente
 
-| RC | Descripción | Prioridad | Responsable | Issue | PR | Estado |
-|---|---|---|---|---|---|---|
-| Pendiente | Pendiente de revisión docente | - | - | - | - | Pendiente |
+La primera revisión docente del Segundo Parcial
+se encuentra registrada en el [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+
+| RC | Descripción | Responsable | Issue | PR | Estado |
+|---|---|---|---|---|---|
+| RC1 | Actualización del README | Coordinador/DevOps | #146 | #147 | Integrada |
+| RC2 | Cuarta revisión asistida por IA | Coordinador/DevOps | #148 | #164 | Pendiente de revisión e integración |
+| RC3 | Corrección del título del PR #138 | Coordinador/DevOps | #149 | #150 | Integrada |
+| RC4 | Corrección del título del PR #143 | Coordinador/DevOps | #151 | #152 | Integrada |
+| RC5 | Corrección de talles del modal | Coordinador/DevOps | #153 | #154 | Integrada |
+| RC6 | Unificación de la cantidad de revisiones | Coordinador/DevOps | #155 | #156 | Integrada |
+| RC7 | Actualización de issues y tablero Kanban | Coordinador/DevOps | #157 | #158 | Integrada |
+| RC8 | Formalización de Lighthouse como TC14 | Coordinador/DevOps | #159 | #160 | Integrada |
+| RC9 | Incorporación del título del Segundo Parcial | Coordinador/DevOps | #161 | #163 | Integrada |
+
+### Resolución excepcional de la RC2
+
+El docente autorizó el 29/11/2026 la revisión
+asistida por IA de los PR de corrección dirigidos
+a release/segundo-parcial, incluyendo aquellos
+previamente integrados.
+
+Esta modalidad reemplaza excepcionalmente la cuarta
+revisión de un PR ajeno solicitada originalmente.
+
+Se completaron las ocho revisiones retrospectivas
+y se trataron los once hallazgos identificados.
+
+- [Anexo RC2 - Revisiones retrospectivas](./anexo-rc2-code-review.md).
+- [Autorización docente](../../04-testing/capturas/rc2-code-review/rc2-autorizacion-docente.png).
+- [Issue #148](https://github.com/dantebiondi666-prog/tienda-online/issues/148).
+
+La integración de la RC2 y la aprobación docente
+definitiva permanecen pendientes.
 
 ## 14. Obstáculos y reasignaciones
 
@@ -2679,22 +2770,144 @@ Aprobación definitiva pendiente de Dante.
   adicionales.
 - Se solicitó actualizar los estados de las issues
   #134, #139 y #140.
-- La configuración de GitHub Pages se realizará cuando
-  esté disponible la rama release/segundo-parcial.
+- Inicialmente, la configuración de GitHub Pages
+  se encontraba pendiente de la disponibilidad
+  de la rama release/segundo-parcial.
+- Posteriormente, se preparó la rama de entrega
+  y se publicó el sitio mediante GitHub Pages.
+- La configuración y publicación se documentaron
+  en el README del proyecto.
 
-Estado: coordinación realizada, ejecución pendiente
-de confirmación.
+URL del sitio publicado:
+https://dantebiondi666-prog.github.io/tienda-online/
+
+Estado: coordinación realizada y actualización del tablero
+Kanban verificada el 29/11/2026.
+
+### RC7 — Actualización de issues y tablero Kanban
+
+A partir de las observaciones docentes registradas en
+el PR #145, se actualizaron las issues pendientes y
+se verificaron sus estados en GitHub Projects.
+
+| Issue | Descripción | Estado verificado |
+|---|---|---|
+| #133 | Coordinador / DevOps | In progress |
+| #148 | RC2 - Cuarta revisión de PR asistida por IA | In progress |
+| #157 | RC7 - Actualización de issues y Kanban | In progress |
+| #139 | Performance Lighthouse | Done |
+| #140 | SEO Lighthouse | Done |
+
+Se verificó el cumplimiento del límite de tres tareas
+simultáneas en la columna In progress (3/3).
+
+Las issues #139 y #140 se encuentran cerradas y
+ubicadas en Done. La captura acredita su estado
+administrativo, no la ejecución de un nuevo retest.
+
+Los estados registrados corresponden al momento
+de obtención de la evidencia.
+
+**Trazabilidad:**
+
+- Issue: [#157](https://github.com/dantebiondi666-prog/tienda-online/issues/157).
+- PR: [#158](https://github.com/dantebiondi666-prog/tienda-online/pull/158).
+- Revisión docente: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+
+**Evidencia del tablero Kanban:**
+
+![RC7 - Tablero Kanban actualizado](../../04-testing/capturas/rc7-issues-kanban/rc7-kanban.png)
+
+#### Estado final de la RC7
+
+La actualización del tablero Kanban fue verificada
+y documentada mediante las evidencias incorporadas.
+
+- PR #158 integrado en `release/segundo-parcial`.
+- Commit de integración: `91f5df5`.
+- Issue #157 cerrada como completada.
+- Estado de la issue #157 en GitHub Projects: Done.
+
+Los estados de la tabla anterior corresponden
+al momento de obtención de la evidencia histórica.
+
+El cierre administrativo de las issues #139 y #140
+no implica la ejecución de un nuevo retest técnico.
+
+**Estado de la RC7:** resuelta, integrada y cerrada.
+
+**Trazabilidad del cierre:**
+[Issue #157](https://github.com/dantebiondi666-prog/tienda-online/issues/157) y [PR #158](https://github.com/dantebiondi666-prog/tienda-online/pull/158).
 
 ## 15. Evidencias finales
 
-- GitHub Projects: pendiente.
-- PR del Coordinador: pendiente.
-- URL de GitHub Pages: pendiente.
-- PR de entrega: pendiente.
+- GitHub Projects: [Tablero Kanban del proyecto](https://github.com/users/dantebiondi666-prog/projects/3/views/1).
+- Evidencia RC7: [Tablero Kanban actualizado](../../04-testing/capturas/rc7-issues-kanban/rc7-kanban.png).
+- PR del Coordinador: [PR #138](https://github.com/dantebiondi666-prog/tienda-online/pull/138), integrado hacia develop.
+- URL de GitHub Pages: [Tienda Online](https://dantebiondi666-prog.github.io/tienda-online/).
+- PR de entrega: [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145).
+- Autorización excepcional del docente: [Evidencia RC2](../../04-testing/capturas/rc2-code-review/rc2-autorizacion-docente.png).
+- Revisiones retrospectivas asistidas por IA: [Anexo RC2](./anexo-rc2-code-review.md).
+- Issue de seguimiento de RC2: [#148](https://github.com/dantebiondi666-prog/tienda-online/issues/148).
+- PR de la RC2: [PR #164](https://github.com/dantebiondi666-prog/tienda-online/pull/164), pendiente de revisión e integración.
+- Validación automatizada final de RC2: 236 pruebas, 0 fallos.
+- Cobertura final: 98,91% de sentencias, 97,35% de ramas, 100% de funciones y 98,91% de líneas.
+- Evidencia de pruebas finales: [Jasmine](../../04-testing/capturas/rc2-code-review/rc2-tests-final.png).
+- Evidencia de cobertura final: [Cobertura](../../04-testing/capturas/rc2-code-review/rc2-cobertura-final.png).
 - LGTM y Approve del Segundo Parcial: pendiente.
+- Merge hacia master: pendiente.
 - Release v2.0-segundo-parcial: pendiente.
 - PR de backport final: pendiente.
+- Evidencia de publicación: [Configuración de GitHub Pages](../../04-testing/capturas/github-pages/github-pages-segundo-parcial.jpg).
 
 ## 16. Conclusión
 
-Pendiente de completar al finalizar el Segundo Parcial, considerando los resultados obtenidos, el cumplimiento de los criterios de aceptación y las correcciones realizadas.
+Durante el Segundo Parcial se realizaron las tareas
+de coordinación, integración, revisión técnica,
+seguimiento y documentación correspondientes al
+rol de Coordinador/DevOps.
+
+Se integraron las contribuciones relacionadas con
+Fetch y APIs, la biblioteca AOS y las pruebas
+automatizadas del Tester QA.
+
+Se documentaron siete instancias originales de
+revisión asistida por IA sobre tres PR distintos
+de compañeros.
+
+A partir de las observaciones docentes, se
+implementaron e integraron las correcciones
+RC1 y RC3 a RC9.
+
+Para resolver la RC2 se realizaron ocho revisiones
+retrospectivas asistidas por IA, conforme a la
+autorización excepcional del docente del 29/11/2026.
+
+Estas revisiones permitieron identificar once
+hallazgos y observaciones, fortalecer las pruebas
+automatizadas y mejorar la consistencia, trazabilidad
+y actualización de la documentación.
+
+Se corrigieron diez hallazgos y se documentó
+explícitamente una limitación de reproducibilidad
+de la auditoría Lighthouse.
+
+Los resultados y las evidencias se encuentran
+registrados en el Anexo RC2 y en los documentos
+correspondientes del proyecto.
+
+Se completó la validación automatizada final de la RC2,
+con 236 pruebas, cero fallos y una cobertura de líneas
+del 98,91%.
+
+Se creó el PR #164 para integrar las correcciones
+en la rama release/segundo-parcial.
+
+Al momento de redactar esta conclusión provisoria,
+permanece pendiente la finalización de su revisión
+técnica, su aprobación, integración y el cierre
+de la issue #148.
+
+La aprobación docente definitiva, la publicación
+de la release y el backport final se realizarán
+una vez completadas las etapas correspondientes.

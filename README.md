@@ -28,7 +28,7 @@ Ofrecer una experiencia simple para consultar prendas, comparar sus característ
 - Lighthouse (auditorías de rendimiento, accesibilidad, buenas prácticas y SEO).
 - ChatGPT (asistencia de IA para revisiones de código y coordinación técnica).
 
-Fetch, AOS y el testing avanzado de QA ya se integraron en `develop` mediante los PR #137, #136 y #144. La rama del Coordinador/DevOps incorpora además las correcciones de Lighthouse del PR #143 y se encuentra validada localmente. Su integración definitiva mediante el PR #138 y la publicación del Segundo Parcial siguen pendientes.
+Fetch, AOS y el testing avanzado de QA fueron integrados en `develop` mediante los PR #137, #136 y #144. Se incorporaron las correcciones de Lighthouse del PR #143. El PR [#138](https://github.com/dantebiondi666-prog/tienda-online/pull/138), correspondiente al Coordinador/DevOps, fue aprobado e integrado en `develop`. El Segundo Parcial se encuentra publicado mediante GitHub Pages.
 
 ## Funcionalidades previstas
 
@@ -185,12 +185,27 @@ El equipo organiza las tareas mediante GitHub Projects y utiliza ramas independi
 - [x] Revisión formal, revalidación e integración de QA (#144).
 - [x] Sincronización de la rama del Coordinador con `develop` y validación automatizada posterior.
 - [x] Auditoría Lighthouse de la integración local combinada.
-- [ ] Completar el requisito de cuatro PR distintos revisados según la rúbrica.
-- [ ] Integración del PR del Coordinador (#138) hacia `develop`.
-- [ ] Preparación de `release/segundo-parcial`, configuración de GitHub Pages y entrega.
-- [ ] Verificación del sitio publicado.
+- [x] Completar las ocho revisiones retrospectivas asistidas por IA según la modalidad excepcional autorizada por el docente para la RC2.
+- [x] Integración del PR del Coordinador (#138) hacia `develop`.
+- [x] Preparación de `release/segundo-parcial`, configuración de GitHub Pages y entrega.
+- [x] Verificación final del sitio publicado.
+- [x] Integración de la RC2 y cierre de la issue #148.
+- [ ] Aprobación docente definitiva del Segundo Parcial.
+- [ ] Integración hacia `master`, publicación de la release y backport final hacia `develop`.
 
-Se documentaron siete instancias de revisión asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144), con seis Request Changes aceptados. El PR #138 recibió además una revisión asistida por IA de Dante; su tratamiento se registra separadamente en el SPEC. El cómputo de una autorrevisión como cuarto PR de la rúbrica requiere confirmación. Las revalidaciones no se contabilizan como PR independientes. El PR #142 se cerró sin merge y fue reemplazado por el #143 para respetar el flujo de integración acordado.
+Se documentaron siete instancias de revisión asistidas por IA sobre tres PR distintos de compañeros (#137, #136 y #144), con seis Request Changes aceptados. Las revalidaciones no se contabilizan como PR independientes.
+
+El PR #138 recibió además una revisión asistida por IA de Dante y un tratamiento complementario documentado en el SPEC del Coordinador/DevOps. Este registro no se contabiliza para el requisito original de cuatro PR ajenos distintos.
+
+El 29/11/2026, el docente autorizó excepcionalmente resolver la RC2 mediante revisiones asistidas por IA de los PR de corrección dirigidos a `release/segundo-parcial`, incluyendo aquellos que ya fueron integrados.
+
+Se completaron ocho revisiones retrospectivas correspondientes a los PR #147, #150, #152, #154, #156, #158, #160 y #163.
+
+Estas revisiones se documentaron de manera independiente de las siete instancias originales, incluyendo los prompts utilizados, hallazgos, severidades, decisiones, correcciones y verificaciones realizadas.
+
+La documentación completa se encuentra disponible en el [Anexo RC2 — Revisiones retrospectivas asistidas por IA](docs/03-specs/segundo-parcial/anexo-rc2-code-review.md).
+
+El PR #142 se cerró sin merge y fue reemplazado por el #143 para respetar el flujo de integración acordado.
 
 ### Documentación y seguimiento
 
@@ -199,7 +214,7 @@ Se documentaron siete instancias de revisión asistidas por IA sobre tres PR dis
 - [SPEC de Fetch](docs/03-specs/segundo-parcial/spec-dev-async-fetch.md)
 - [SPEC de AOS](docs/03-specs/segundo-parcial/spec-dev-libreria-externa.md)
 - [Documentación de la librería AOS](docs/06-librerias/libreria-doc.md)
-- [Auditoría Lighthouse post-correcciones](docs/04-testing/lighthouse-post-correcciones.md)
+- [TC14 — Auditoría Lighthouse post-correcciones](docs/04-testing/test-case-14-lighthouse-post-correcciones.md)
 - [Testing JavaScript](js/test/testing-doc.md)
 - [Issue del Coordinador #133](https://github.com/dantebiondi666-prog/tienda-online/issues/133)
 - [PR del Coordinador #138](https://github.com/dantebiondi666-prog/tienda-online/pull/138)
@@ -215,7 +230,21 @@ Se documentaron siete instancias de revisión asistidas por IA sobre tres PR dis
 - [GitHub Projects - Kanban](https://github.com/users/dantebiondi666-prog/projects/3)
 - [Changelog del proyecto](changelog.md)
 
-**Estado al 27/11/2026:** Fetch, AOS y QA integrados en `develop`; correcciones de Lighthouse incorporadas a la rama del Coordinador, sincronizada y validada con 235 pruebas sin fallos. El PR #138 está en revisión. La release del Segundo Parcial, la actualización de GitHub Pages y la entrega siguen pendientes.
+**Estado al 28/11/2026:** Fetch, AOS y QA integrados en `develop`. Las correcciones de Lighthouse fueron incorporadas mediante el PR #143 y el PR #138 del Coordinador/DevOps fue aprobado y mergeado a `develop`.
+
+La entrega del Segundo Parcial se encuentra en el [PR #145](https://github.com/dantebiondi666-prog/tienda-online/pull/145), desde `release/segundo-parcial` hacia `master`.
+
+El sitio se encuentra publicado en [GitHub Pages](https://dantebiondi666-prog.github.io/tienda-online/), configurado desde la rama `release/segundo-parcial`. La entrega fue notificada en Slack y realizada en el campus virtual por el Coordinador.
+
+Las nueve Request Changes (RC1 a RC9) de la primera revisión docente fueron integradas en la rama `release/segundo-parcial`.
+
+La RC2 fue resuelta mediante ocho revisiones retrospectivas asistidas por IA y la revisión del propio PR #164.
+
+El PR #164 fue integrado mediante el commit `03e5a80` y la issue #148 fue cerrada y trasladada a Done en el tablero Kanban.
+
+La validación automatizada final obtuvo 236 pruebas, cero fallos y una cobertura de líneas del 98,91%.
+
+Quedan pendientes la aprobación docente definitiva (LGTM y Approve), el merge hacia `master`, la publicación del tag y release `v2.0-segundo-parcial` y el backport final hacia `develop`.
 
 ## Cómo ejecutar el proyecto y los tests
 
